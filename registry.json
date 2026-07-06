@@ -1,0 +1,76 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "arrange-desk-component",
+  "homepage": "https://github.com/hasinitharupaba/arrange-desk-component",
+  "items": [
+    {
+      "name": "desk-arranger",
+      "type": "registry:item",
+      "title": "Desk Arranger",
+      "description": "A playful draggable desk scene component for interactive portfolios and about pages.",
+      "dependencies": ["framer-motion", "clsx", "tailwind-merge"],
+      "files": [
+        {
+          "path": "components/arrange-desk/desk-canvas.tsx",
+          "type": "registry:component",
+          "target": "~/components/arrange-desk/desk-canvas.tsx"
+        },
+        {
+          "path": "components/arrange-desk/desk-item.tsx",
+          "type": "registry:component",
+          "target": "~/components/arrange-desk/desk-item.tsx"
+        },
+        {
+          "path": "components/arrange-desk/desk-info-panel.tsx",
+          "type": "registry:component",
+          "target": "~/components/arrange-desk/desk-info-panel.tsx"
+        },
+        {
+          "path": "hooks/desk-canvas-hooks/use-breakpoint.ts",
+          "type": "registry:hook",
+          "target": "~/hooks/desk-canvas-hooks/use-breakpoint.ts"
+        },
+        {
+          "path": "hooks/desk-canvas-hooks/use-resize-size.ts",
+          "type": "registry:hook",
+          "target": "~/hooks/desk-canvas-hooks/use-resize-size.ts"
+        },
+        {
+          "path": "hooks/desk-canvas-hooks/use-drag-sounds.ts",
+          "type": "registry:hook",
+          "target": "~/hooks/desk-canvas-hooks/use-drag-sounds.ts"
+        },
+        {
+          "path": "hooks/desk-canvas-hooks/use-desk-state.ts",
+          "type": "registry:hook",
+          "target": "~/hooks/desk-canvas-hooks/use-desk-state.ts"
+        },
+        {
+          "path": "lib/desk-items.ts",
+          "type": "registry:lib",
+          "target": "~/lib/desk-items.ts"
+        },
+        {
+          "path": "lib/desk-types.ts",
+          "type": "registry:lib",
+          "target": "~/lib/desk-types.ts"
+        },
+        {
+          "path": "lib/desk-constants.ts",
+          "type": "registry:lib",
+          "target": "~/lib/desk-constants.ts"
+        },
+        {
+          "path": "lib/desk-utils.ts",
+          "type": "registry:lib",
+          "target": "~/lib/desk-utils.ts"
+        },
+        {
+          "path": "lib/utils.ts",
+          "type": "registry:lib",
+          "target": "~/lib/utils.ts"
+        }
+      ]
+    }
+  ]
+}
